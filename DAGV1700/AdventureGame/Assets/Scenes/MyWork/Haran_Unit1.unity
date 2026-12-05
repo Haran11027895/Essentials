@@ -12316,27 +12316,63 @@ PrefabInstance:
       value: ScoreNum
       objectReference: {fileID: 0}
     - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
+      propertyPath: gameActionObj
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
+      propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
       propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
+      propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
       propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
+      objectReference: {fileID: 11400000, guid: fe01f31836489f646aae57b074b75428, type: 2}
+    - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
+      propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
       objectReference: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
     - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
+      propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
       propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetValue
+      objectReference: {fileID: 0}
+    - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
+      propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: UpdateText
       objectReference: {fileID: 0}
     - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
       propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: IntData, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
+      propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: TextMeshProBehaviour, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
       propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
+      propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgument
+      value: 
       objectReference: {fileID: 11400000, guid: fe01f31836489f646aae57b074b75428, type: 2}
     - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
       propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
+      propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: IntData, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7615708208363523827, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
