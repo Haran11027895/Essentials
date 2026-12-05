@@ -12384,7 +12384,7 @@ PrefabInstance:
       objectReference: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
     - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
       propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6422687879115148066, guid: a8fc1d2e58d48a344bc01d0b03010c90, type: 3}
       propertyPath: awakeEvent.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
